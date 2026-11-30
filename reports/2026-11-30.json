@@ -1,0 +1,75 @@
+{
+ "date": "2026-11-30",
+ "checked": "2026-11-30T18:25+02:00",
+ "sources": {
+  "zaplata.bg": 363,
+  "Himalayas": 322,
+  "Jobicy": 100,
+  "Remote OK": 100,
+  "Working Nomads": 36,
+  "We Work Remotely": 100,
+  "Remotive": 15
+ },
+ "errors": [],
+ "sections": [
+  {
+   "title": "На български или търсят български език",
+   "jobs": [
+    {
+     "source": "Himalayas",
+     "key": "Himalayas:https://himalayas.app/companies/lifted-an-upwork-company/jobs/native-bulgarian-speakers-for-ai-training",
+     "url": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/native-bulgarian-speakers-for-ai-training",
+     "title": "Native Bulgarian Speakers for AI Training",
+     "company": "Lifted (an Upwork Company)",
+     "city": "Bulgaria",
+     "salary": "",
+     "posted": "2026-11-29",
+     "until": "2027-01-28",
+     "remote": true,
+     "kind": "Contractor",
+     "roles": [],
+     "flags": [
+      "обявата е на английски"
+     ],
+     "bulgarian": true,
+     "no_experience": false,
+     "effort": -1.1,
+     "level": "Лесна",
+     "hours": "part",
+     "first_seen": "2026-11-30",
+     "last_seen": "2026-11-30"
+    },
+    {
+     "source": "Jobicy",
+     "key": "Jobicy:164869",
+     "url": "https://jobicy.com/jobs/164869-ads-quality-rater-bulgarian-bulgaria-3",
+     "title": "Ads Quality Rater - Bulgarian (Bulgaria)",
+     "company": "Welo Global",
+     "city": "Bulgaria",
+     "salary": "7–7 USD",
+     "posted": "2026-11-29",
+     "until": "",
+     "remote": true,
+     "kind": "Contract",
+     "roles": [
+      "AI / транскрипция"
+     ],
+     "flags": [
+      "обявата е на английски"
+     ],
+     "bulgarian": true,
+     "no_experience": false,
+     "effort": 0.1,
+     "level": "Лесна",
+     "hours": "part",
+     "first_seen": "2026-11-30",
+     "last_seen": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "title": "Други дистанционни обяви (на английски)",
+   "jobs": []
+  }
+ ]
+}
