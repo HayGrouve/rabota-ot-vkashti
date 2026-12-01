@@ -1,28 +1,4 @@
 {
- "Himalayas:https://himalayas.app/companies/welo-global/jobs/shape-the-future-of-ai-bulgarian-talent-hub": {
-  "source": "Himalayas",
-  "key": "Himalayas:https://himalayas.app/companies/welo-global/jobs/shape-the-future-of-ai-bulgarian-talent-hub",
-  "url": "https://himalayas.app/companies/welo-global/jobs/shape-the-future-of-ai-bulgarian-talent-hub",
-  "title": "Shape the Future of AI — Bulgarian Talent Hub",
-  "company": "Welo Global",
-  "city": "Bulgaria",
-  "salary": "",
-  "posted": "2026-10-02",
-  "until": "2026-12-01",
-  "remote": true,
-  "kind": "Contractor",
-  "roles": [],
-  "flags": [
-   "обявата е на английски"
-  ],
-  "bulgarian": true,
-  "no_experience": false,
-  "effort": -0.8,
-  "level": "Лесна",
-  "hours": "freelance",
-  "first_seen": "2026-10-27",
-  "last_seen": "2026-11-30"
- },
  "Himalayas:https://himalayas.app/companies/kapres-technology-s-l/jobs/specialist-blue-yonder-formally-jda-dispatcher-remote": {
   "source": "Himalayas",
   "key": "Himalayas:https://himalayas.app/companies/kapres-technology-s-l/jobs/specialist-blue-yonder-formally-jda-dispatcher-remote",
@@ -522,6 +498,6 @@
   "level": "Лесна",
   "hours": "part",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-02"
  }
 }
