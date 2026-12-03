@@ -23,7 +23,7 @@
   "level": "Средна",
   "hours": "full",
   "first_seen": "2026-11-02",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-03"
  },
  "Himalayas:https://himalayas.app/companies/inv/jobs/detective-police-officers-freelance-ai-trainer-project": {
   "source": "Himalayas",
@@ -49,33 +49,7 @@
   "level": "Лесна",
   "hours": "freelance",
   "first_seen": "2026-11-02",
-  "last_seen": "2026-11-30"
- },
- "Himalayas:https://himalayas.app/companies/onepilot/jobs/customer-service-representative-5315360173": {
-  "source": "Himalayas",
-  "key": "Himalayas:https://himalayas.app/companies/onepilot/jobs/customer-service-representative-5315360173",
-  "url": "https://himalayas.app/companies/onepilot/jobs/customer-service-representative-5315360173",
-  "title": "Customer service representative",
-  "company": "Onepilot",
-  "city": "Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden",
-  "salary": "",
-  "posted": "2026-11-04",
-  "until": "2026-12-02",
-  "remote": true,
-  "kind": "Contractor",
-  "roles": [
-   "Обслужване на клиенти"
-  ],
-  "flags": [
-   "обявата е на английски"
-  ],
-  "bulgarian": false,
-  "no_experience": false,
-  "effort": -1.1,
-  "level": "Лесна",
-  "hours": "part",
-  "first_seen": "2026-11-04",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-03"
  },
  "Himalayas:https://himalayas.app/companies/sutherland/jobs/airline-customer-support-specialist-with-english-remote-within-bulgaria": {
   "source": "Himalayas",
@@ -103,7 +77,7 @@
   "level": "По-трудна",
   "hours": "full",
   "first_seen": "2026-11-07",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-03"
  },
  "Himalayas:https://himalayas.app/companies/micro1/jobs/generalist-for-data-annotation-4376089855": {
   "source": "Himalayas",
@@ -130,7 +104,7 @@
   "level": "Лесна",
   "hours": "freelance",
   "first_seen": "2026-11-07",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-03"
  },
  "Himalayas:https://himalayas.app/companies/operationsarmy/jobs/customer-service-representative-bulgaria-remote": {
   "source": "Himalayas",
@@ -157,7 +131,7 @@
   "level": "По-трудна",
   "hours": "full",
   "first_seen": "2026-11-10",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-03"
  },
  "Himalayas:https://himalayas.app/companies/tsmg/jobs/audio-transcription-specialist-bulgarian-language": {
   "source": "Himalayas",
@@ -184,7 +158,7 @@
   "level": "Средна",
   "hours": "freelance",
   "first_seen": "2026-11-16",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-03"
  },
  "Himalayas:https://himalayas.app/companies/tsmg/jobs/quality-control-specialist-for-ai-ml-with-bulgarian-language": {
   "source": "Himalayas",
@@ -209,60 +183,7 @@
   "level": "Средна",
   "hours": "part",
   "first_seen": "2026-11-16",
-  "last_seen": "2026-11-30"
- },
- "Himalayas:https://himalayas.app/companies/micro1/jobs/customer-experience-cx-specialist": {
-  "source": "Himalayas",
-  "key": "Himalayas:https://himalayas.app/companies/micro1/jobs/customer-experience-cx-specialist",
-  "url": "https://himalayas.app/companies/micro1/jobs/customer-experience-cx-specialist",
-  "title": "Customer Experience (CX) Specialist",
-  "company": "micro1",
-  "city": "Worldwide",
-  "salary": "20–44 USD",
-  "posted": "2026-11-18",
-  "until": "2027-01-17",
-  "remote": true,
-  "kind": "Contractor",
-  "roles": [
-   "Обслужване на клиенти"
-  ],
-  "flags": [
-   "обявата е на английски"
-  ],
-  "bulgarian": false,
-  "no_experience": false,
-  "effort": -0.4,
-  "level": "Лесна",
-  "hours": "freelance",
-  "first_seen": "2026-11-18",
-  "last_seen": "2026-11-30"
- },
- "Himalayas:https://himalayas.app/companies/clera/jobs/expert-talent-pool-annotation-associate-5074128877": {
-  "source": "Himalayas",
-  "key": "Himalayas:https://himalayas.app/companies/clera/jobs/expert-talent-pool-annotation-associate-5074128877",
-  "url": "https://himalayas.app/companies/clera/jobs/expert-talent-pool-annotation-associate-5074128877",
-  "title": "Expert Talent Pool, Annotation Associate",
-  "company": "Clera",
-  "city": "Worldwide",
-  "salary": "15–35 USD",
-  "posted": "2026-11-18",
-  "until": "2027-01-17",
-  "remote": true,
-  "kind": "Full Time",
-  "roles": [
-   "AI / транскрипция"
-  ],
-  "flags": [
-   "изисква 5+ г. опит",
-   "обявата е на английски"
-  ],
-  "bulgarian": false,
-  "no_experience": false,
-  "effort": 7.8,
-  "level": "По-трудна",
-  "hours": "full",
-  "first_seen": "2026-11-18",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-03"
  },
  "Himalayas:https://himalayas.app/companies/micro1/jobs/video-data-entry-specialist-latam-1384375471": {
   "source": "Himalayas",
@@ -288,7 +209,7 @@
   "level": "Лесна",
   "hours": "freelance",
   "first_seen": "2026-11-18",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-03"
  },
  "Himalayas:https://himalayas.app/companies/micro1/jobs/retail-customer-support-specialist": {
   "source": "Himalayas",
@@ -314,7 +235,7 @@
   "level": "Лесна",
   "hours": "part",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-03"
  },
  "Himalayas:https://himalayas.app/companies/rws-group/jobs/ai-data-specialist-bulgarian": {
   "source": "Himalayas",
@@ -341,34 +262,7 @@
   "level": "Лесна",
   "hours": "part",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-30"
- },
- "Himalayas:https://himalayas.app/companies/clera/jobs/expert-annotation-specialist-2411866602": {
-  "source": "Himalayas",
-  "key": "Himalayas:https://himalayas.app/companies/clera/jobs/expert-annotation-specialist-2411866602",
-  "url": "https://himalayas.app/companies/clera/jobs/expert-annotation-specialist-2411866602",
-  "title": "Expert Annotation Specialist",
-  "company": "Clera",
-  "city": "Worldwide",
-  "salary": "40–75 USD",
-  "posted": "2026-11-24",
-  "until": "2027-01-23",
-  "remote": true,
-  "kind": "Full Time",
-  "roles": [
-   "AI / транскрипция"
-  ],
-  "flags": [
-   "изисква 5+ г. опит",
-   "обявата е на английски"
-  ],
-  "bulgarian": false,
-  "no_experience": false,
-  "effort": 7.8,
-  "level": "По-трудна",
-  "hours": "full",
-  "first_seen": "2026-11-24",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-03"
  },
  "Himalayas:https://himalayas.app/companies/vbuzz-marketing/jobs/chat-support-specialist-digital-media-brands": {
   "source": "Himalayas",
@@ -395,7 +289,7 @@
   "level": "Средна",
   "hours": "full",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-03"
  },
  "Himalayas:https://himalayas.app/companies/inv/jobs/bulgarian-language-specialist-freelance-ai-trainer-project": {
   "source": "Himalayas",
@@ -421,34 +315,7 @@
   "level": "Лесна",
   "hours": "freelance",
   "first_seen": "2026-11-29",
-  "last_seen": "2026-11-30"
- },
- "Himalayas:https://himalayas.app/companies/aethercore/jobs/customer-support-hiring-now-work-remotely": {
-  "source": "Himalayas",
-  "key": "Himalayas:https://himalayas.app/companies/aethercore/jobs/customer-support-hiring-now-work-remotely",
-  "url": "https://himalayas.app/companies/aethercore/jobs/customer-support-hiring-now-work-remotely",
-  "title": "Customer Support HIRING NOW / Work REMOTELY",
-  "company": "AetherCore",
-  "city": "Bulgaria, Greece, Malta, Portugal, Romania, Spain",
-  "salary": "",
-  "posted": "2026-11-29",
-  "until": "2027-01-28",
-  "remote": true,
-  "kind": "Full Time",
-  "roles": [
-   "Обслужване на клиенти"
-  ],
-  "flags": [
-   "изисква опит",
-   "обявата е на английски"
-  ],
-  "bulgarian": false,
-  "no_experience": false,
-  "effort": 4.3,
-  "level": "По-трудна",
-  "hours": "full",
-  "first_seen": "2026-11-29",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-03"
  },
  "Himalayas:https://himalayas.app/companies/lifted-an-upwork-company/jobs/native-bulgarian-speakers-for-ai-training": {
   "source": "Himalayas",
@@ -472,7 +339,7 @@
   "level": "Лесна",
   "hours": "part",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-03"
  },
  "Jobicy:164869": {
   "source": "Jobicy",
@@ -498,6 +365,216 @@
   "level": "Лесна",
   "hours": "part",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-02"
+  "last_seen": "2026-12-03"
+ },
+ "Himalayas:https://himalayas.app/companies/welo-global/jobs/ads-quality-rater-bulgarian-bulgaria": {
+  "source": "Himalayas",
+  "key": "Himalayas:https://himalayas.app/companies/welo-global/jobs/ads-quality-rater-bulgarian-bulgaria",
+  "url": "https://himalayas.app/companies/welo-global/jobs/ads-quality-rater-bulgarian-bulgaria",
+  "title": "Ads Quality Rater - Bulgarian (Bulgaria)",
+  "company": "Welo Global",
+  "city": "Bulgaria",
+  "salary": "7–7 USD",
+  "posted": "2026-11-30",
+  "until": "2027-01-29",
+  "remote": true,
+  "kind": "Contractor",
+  "roles": [
+   "AI / транскрипция"
+  ],
+  "flags": [
+   "обявата е на английски"
+  ],
+  "bulgarian": true,
+  "no_experience": false,
+  "effort": 0.1,
+  "level": "Лесна",
+  "hours": "part",
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03"
+ },
+ "Himalayas:https://himalayas.app/companies/rise-data-labs/jobs/remote-image-annotation-specialist-flexible-hours": {
+  "source": "Himalayas",
+  "key": "Himalayas:https://himalayas.app/companies/rise-data-labs/jobs/remote-image-annotation-specialist-flexible-hours",
+  "url": "https://himalayas.app/companies/rise-data-labs/jobs/remote-image-annotation-specialist-flexible-hours",
+  "title": "Remote Image Annotation Specialist (Flexible Hours)",
+  "company": "Rise Data Labs",
+  "city": "Worldwide",
+  "salary": "",
+  "posted": "2026-11-30",
+  "until": "2027-01-29",
+  "remote": true,
+  "kind": "Contractor",
+  "roles": [
+   "AI / транскрипция"
+  ],
+  "flags": [
+   "обявата е на английски"
+  ],
+  "bulgarian": false,
+  "no_experience": false,
+  "effort": -0.9,
+  "level": "Лесна",
+  "hours": "part",
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03"
+ },
+ "Himalayas:https://himalayas.app/companies/mercor/jobs/game-annotator-fully-remote-upto-17-hr": {
+  "source": "Himalayas",
+  "key": "Himalayas:https://himalayas.app/companies/mercor/jobs/game-annotator-fully-remote-upto-17-hr",
+  "url": "https://himalayas.app/companies/mercor/jobs/game-annotator-fully-remote-upto-17-hr",
+  "title": "Game Annotator - Fully Remote | Upto $17/hr",
+  "company": "Mercor",
+  "city": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+  "salary": "16–17 USD",
+  "posted": "2026-12-01",
+  "until": "2027-01-29",
+  "remote": true,
+  "kind": "Contractor",
+  "roles": [
+   "AI / транскрипция"
+  ],
+  "flags": [
+   "обявата е на английски"
+  ],
+  "bulgarian": false,
+  "no_experience": false,
+  "effort": -0.6,
+  "level": "Лесна",
+  "hours": "freelance",
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03"
+ },
+ "Himalayas:https://himalayas.app/companies/mercor/jobs/ai-annotation-specialist-fully-remote-upto-30-hr-3730536384": {
+  "source": "Himalayas",
+  "key": "Himalayas:https://himalayas.app/companies/mercor/jobs/ai-annotation-specialist-fully-remote-upto-30-hr-3730536384",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-annotation-specialist-fully-remote-upto-30-hr-3730536384",
+  "title": "AI Annotation Specialist - Fully Remote | Upto $30/hr",
+  "company": "Mercor",
+  "city": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+  "salary": "24–30 USD",
+  "posted": "2026-12-01",
+  "until": "2027-01-28",
+  "remote": true,
+  "kind": "Contractor",
+  "roles": [
+   "AI / транскрипция"
+  ],
+  "flags": [
+   "обявата е на английски",
+   "изисква отличен английски"
+  ],
+  "bulgarian": false,
+  "no_experience": false,
+  "effort": 1.6,
+  "level": "Средна",
+  "hours": "freelance",
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03"
+ },
+ "Himalayas:https://himalayas.app/companies/mercor/jobs/ai-annotation-specialist-fully-remote-up-to-30-hr": {
+  "source": "Himalayas",
+  "key": "Himalayas:https://himalayas.app/companies/mercor/jobs/ai-annotation-specialist-fully-remote-up-to-30-hr",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-annotation-specialist-fully-remote-up-to-30-hr",
+  "title": "AI Annotation Specialist - Fully Remote | Up to $30/hr",
+  "company": "Mercor",
+  "city": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+  "salary": "30–30 USD",
+  "posted": "2026-12-01",
+  "until": "2026-12-24",
+  "remote": true,
+  "kind": "Contractor",
+  "roles": [
+   "AI / транскрипция"
+  ],
+  "flags": [
+   "обявата е на английски"
+  ],
+  "bulgarian": false,
+  "no_experience": false,
+  "effort": -0.4,
+  "level": "Лесна",
+  "hours": "freelance",
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03"
+ },
+ "Himalayas:https://himalayas.app/companies/mercor/jobs/ai-workflow-evaluator-ai-trainer": {
+  "source": "Himalayas",
+  "key": "Himalayas:https://himalayas.app/companies/mercor/jobs/ai-workflow-evaluator-ai-trainer",
+  "url": "https://himalayas.app/companies/mercor/jobs/ai-workflow-evaluator-ai-trainer",
+  "title": "AI Workflow Evaluator - AI Trainer",
+  "company": "Mercor",
+  "city": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+  "salary": "50–190 USD",
+  "posted": "2026-12-01",
+  "until": "2027-01-30",
+  "remote": true,
+  "kind": "Contractor",
+  "roles": [
+   "AI / транскрипция"
+  ],
+  "flags": [
+   "обявата е на английски"
+  ],
+  "bulgarian": false,
+  "no_experience": false,
+  "effort": 0.0,
+  "level": "Лесна",
+  "hours": "freelance",
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03"
+ },
+ "Himalayas:https://himalayas.app/companies/mercor/jobs/american-voice-artist-ai-trainer": {
+  "source": "Himalayas",
+  "key": "Himalayas:https://himalayas.app/companies/mercor/jobs/american-voice-artist-ai-trainer",
+  "url": "https://himalayas.app/companies/mercor/jobs/american-voice-artist-ai-trainer",
+  "title": "American Voice Artist - AI Trainer",
+  "company": "Mercor",
+  "city": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
+  "salary": "50–50 USD",
+  "posted": "2026-12-01",
+  "until": "2027-01-30",
+  "remote": true,
+  "kind": "Contractor",
+  "roles": [
+   "AI / транскрипция"
+  ],
+  "flags": [
+   "обявата е на английски",
+   "изисква отличен английски"
+  ],
+  "bulgarian": false,
+  "no_experience": false,
+  "effort": 1.6,
+  "level": "Средна",
+  "hours": "freelance",
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03"
+ },
+ "Jobicy:142152": {
+  "source": "Jobicy",
+  "key": "Jobicy:142152",
+  "url": "https://jobicy.com/jobs/142152-transcription-subtitling-specialist-freelance",
+  "title": "Transcription / Subtitling Specialist (Freelance)",
+  "company": "Elevenlabs",
+  "city": "Brazil,  Bulgaria,  Denmark,  France,  Germany,  Japan,  Mexico,  Netherlands,  Poland,  Portugal,  South Korea,  Spain,  Sweden,  UK,  USA",
+  "salary": "",
+  "posted": "2026-12-02",
+  "until": "",
+  "remote": true,
+  "kind": "Part-Time",
+  "roles": [
+   "AI / транскрипция"
+  ],
+  "flags": [
+   "обявата е на английски"
+  ],
+  "bulgarian": false,
+  "no_experience": false,
+  "effort": -0.5,
+  "level": "Лесна",
+  "hours": "part",
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03"
  }
 }
