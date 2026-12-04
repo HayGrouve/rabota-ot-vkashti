@@ -1,0 +1,131 @@
+{
+ "date": "2026-12-04",
+ "checked": "2026-12-04T07:41+02:00",
+ "sources": {
+  "zaplata.bg": 367,
+  "Himalayas": 364,
+  "Jobicy": 100,
+  "Remote OK": 100,
+  "Working Nomads": 39,
+  "We Work Remotely": 100,
+  "Remotive": 15
+ },
+ "errors": [],
+ "sections": [
+  {
+   "title": "На български или търсят български език",
+   "jobs": [
+    {
+     "source": "zaplata.bg",
+     "key": "zaplata.bg:705703",
+     "url": "https://www.zaplata.bg/kontakt-tsentrove-call-centers/sofia/705703/satrudnik-prodazhbi/",
+     "title": "Сътрудник продажби",
+     "company": "Нова 7М ЕООД",
+     "city": "София",
+     "salary": "600–1500 BGN/мес.",
+     "posted": "2026-12-03",
+     "until": "2026-12-31",
+     "remote": true,
+     "kind": "FULL_TIME PART_TIME TEMPORARY",
+     "roles": [
+      "Обслужване на клиенти"
+     ],
+     "flags": [],
+     "bulgarian": true,
+     "no_experience": false,
+     "effort": -1.3,
+     "level": "Лесна",
+     "hours": "part",
+     "first_seen": "2026-12-04",
+     "last_seen": "2026-12-04"
+    },
+    {
+     "source": "Himalayas",
+     "key": "Himalayas:https://himalayas.app/companies/sme-careers/jobs/bulgarian-language-expert",
+     "url": "https://himalayas.app/companies/sme-careers/jobs/bulgarian-language-expert",
+     "title": "Bulgarian Language Expert",
+     "company": "SME Careers",
+     "city": "Bulgaria",
+     "salary": "",
+     "posted": "2026-12-03",
+     "until": "2027-02-01",
+     "remote": true,
+     "kind": "Contractor",
+     "roles": [],
+     "flags": [
+      "изисква 3+ г. опит",
+      "обявата е на английски",
+      "изисква отличен английски"
+     ],
+     "bulgarian": true,
+     "no_experience": false,
+     "effort": 6.4,
+     "level": "По-трудна",
+     "hours": "freelance",
+     "first_seen": "2026-12-04",
+     "last_seen": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "title": "Други дистанционни обяви (на английски)",
+   "jobs": [
+    {
+     "source": "Himalayas",
+     "key": "Himalayas:https://himalayas.app/companies/alignerr/jobs/video-annotation-specialist",
+     "url": "https://himalayas.app/companies/alignerr/jobs/video-annotation-specialist",
+     "title": "Video Annotation Specialist",
+     "company": "Alignerr",
+     "city": "Worldwide",
+     "salary": "",
+     "posted": "2026-12-03",
+     "until": "2027-02-01",
+     "remote": true,
+     "kind": "Contractor",
+     "roles": [
+      "AI / транскрипция"
+     ],
+     "flags": [
+      "изисква опит",
+      "обявата е на английски"
+     ],
+     "bulgarian": false,
+     "no_experience": false,
+     "effort": 4.7,
+     "level": "По-трудна",
+     "hours": "full",
+     "first_seen": "2026-12-04",
+     "last_seen": "2026-12-04"
+    },
+    {
+     "source": "zaplata.bg",
+     "key": "zaplata.bg:705668",
+     "url": "https://www.zaplata.bg/kontakt-tsentrove-call-centers/varna/705668/customer-service-representative-with-english/",
+     "title": "Customer Service Representative with English",
+     "company": "РизълтсСиЕкс България ЕАД",
+     "city": "Варна",
+     "salary": "818–1943 BGN/мес.",
+     "posted": "2026-12-03",
+     "until": "2026-12-31",
+     "remote": true,
+     "kind": "FULL_TIME TEMPORARY",
+     "roles": [
+      "Обслужване на клиенти"
+     ],
+     "flags": [
+      "изисква опит",
+      "обявата е на английски",
+      "има нощни смени"
+     ],
+     "bulgarian": false,
+     "no_experience": false,
+     "effort": 5.1,
+     "level": "По-трудна",
+     "hours": "full",
+     "first_seen": "2026-12-04",
+     "last_seen": "2026-12-04"
+    }
+   ]
+  }
+ ]
+}
