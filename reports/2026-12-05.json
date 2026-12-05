@@ -1,13 +1,13 @@
 {
  "date": "2026-12-05",
- "checked": "2026-12-05T08:31+02:00",
+ "checked": "2026-12-05T15:55+02:00",
  "sources": {
   "zaplata.bg": 369,
   "Jobicy": 100,
   "Remote OK": 99,
-  "Working Nomads": 38,
+  "Working Nomads": 37,
   "We Work Remotely": 100,
-  "Remotive": 16
+  "Remotive": 15
  },
  "errors": [
   "Himalayas: HTTPError: HTTP Error 429: Too Many Requests"
