@@ -341,32 +341,6 @@
   "first_seen": "2026-11-30",
   "last_seen": "2026-12-04"
  },
- "Jobicy:164869": {
-  "source": "Jobicy",
-  "key": "Jobicy:164869",
-  "url": "https://jobicy.com/jobs/164869-ads-quality-rater-bulgarian-bulgaria-3",
-  "title": "Ads Quality Rater - Bulgarian (Bulgaria)",
-  "company": "Welo Global",
-  "city": "Bulgaria",
-  "salary": "7–7 USD",
-  "posted": "2026-11-29",
-  "until": "",
-  "remote": true,
-  "kind": "Contract",
-  "roles": [
-   "AI / транскрипция"
-  ],
-  "flags": [
-   "обявата е на английски"
-  ],
-  "bulgarian": true,
-  "no_experience": false,
-  "effort": 0.1,
-  "level": "Лесна",
-  "hours": "part",
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-12-04"
- },
  "Himalayas:https://himalayas.app/companies/welo-global/jobs/ads-quality-rater-bulgarian-bulgaria": {
   "source": "Himalayas",
   "key": "Himalayas:https://himalayas.app/companies/welo-global/jobs/ads-quality-rater-bulgarian-bulgaria",
@@ -551,32 +525,6 @@
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-04"
  },
- "Jobicy:142152": {
-  "source": "Jobicy",
-  "key": "Jobicy:142152",
-  "url": "https://jobicy.com/jobs/142152-transcription-subtitling-specialist-freelance",
-  "title": "Transcription / Subtitling Specialist (Freelance)",
-  "company": "Elevenlabs",
-  "city": "Brazil,  Bulgaria,  Denmark,  France,  Germany,  Japan,  Mexico,  Netherlands,  Poland,  Portugal,  South Korea,  Spain,  Sweden,  UK,  USA",
-  "salary": "",
-  "posted": "2026-12-02",
-  "until": "",
-  "remote": true,
-  "kind": "Part-Time",
-  "roles": [
-   "AI / транскрипция"
-  ],
-  "flags": [
-   "обявата е на английски"
-  ],
-  "bulgarian": false,
-  "no_experience": false,
-  "effort": -0.5,
-  "level": "Лесна",
-  "hours": "part",
-  "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
- },
  "zaplata.bg:705668": {
   "source": "zaplata.bg",
   "key": "zaplata.bg:705668",
@@ -603,7 +551,7 @@
   "level": "По-трудна",
   "hours": "full",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "zaplata.bg:705703": {
   "source": "zaplata.bg",
@@ -627,7 +575,7 @@
   "level": "Лесна",
   "hours": "part",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  "Himalayas:https://himalayas.app/companies/sme-careers/jobs/bulgarian-language-expert": {
   "source": "Himalayas",
@@ -681,5 +629,32 @@
   "hours": "full",
   "first_seen": "2026-12-04",
   "last_seen": "2026-12-04"
+ },
+ "zaplata.bg:698245": {
+  "source": "zaplata.bg",
+  "key": "zaplata.bg:698245",
+  "url": "https://www.zaplata.bg/proizvodstvo/varna/698245/spetsialist-razrabotka-na-cad-danni-varna/",
+  "title": "Специалист разработка на CAD данни – Варна",
+  "company": "АЛФА КОНСУЛТ БЪЛГАРИЯ ООД",
+  "city": "Варна",
+  "salary": "1200–2500 BGN/мес.",
+  "posted": "2026-12-04",
+  "until": "2027-01-01",
+  "remote": true,
+  "kind": "FULL_TIME TEMPORARY",
+  "roles": [
+   "Данни / проверка / администрация"
+  ],
+  "flags": [
+   "изисква 2+ г. опит",
+   "изисква английски"
+  ],
+  "bulgarian": true,
+  "no_experience": false,
+  "effort": 6.0,
+  "level": "По-трудна",
+  "hours": "full",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05"
  }
 }

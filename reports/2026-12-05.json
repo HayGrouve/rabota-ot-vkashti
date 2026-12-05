@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-05",
+ "checked": "2026-12-05T08:31+02:00",
+ "sources": {
+  "zaplata.bg": 369,
+  "Jobicy": 100,
+  "Remote OK": 99,
+  "Working Nomads": 38,
+  "We Work Remotely": 100,
+  "Remotive": 16
+ },
+ "errors": [
+  "Himalayas: HTTPError: HTTP Error 429: Too Many Requests"
+ ],
+ "sections": [
+  {
+   "title": "На български или търсят български език",
+   "jobs": [
+    {
+     "source": "zaplata.bg",
+     "key": "zaplata.bg:698245",
+     "url": "https://www.zaplata.bg/proizvodstvo/varna/698245/spetsialist-razrabotka-na-cad-danni-varna/",
+     "title": "Специалист разработка на CAD данни – Варна",
+     "company": "АЛФА КОНСУЛТ БЪЛГАРИЯ ООД",
+     "city": "Варна",
+     "salary": "1200–2500 BGN/мес.",
+     "posted": "2026-12-04",
+     "until": "2027-01-01",
+     "remote": true,
+     "kind": "FULL_TIME TEMPORARY",
+     "roles": [
+      "Данни / проверка / администрация"
+     ],
+     "flags": [
+      "изисква 2+ г. опит",
+      "изисква английски"
+     ],
+     "bulgarian": true,
+     "no_experience": false,
+     "effort": 6.0,
+     "level": "По-трудна",
+     "hours": "full",
+     "first_seen": "2026-12-05",
+     "last_seen": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "title": "Други дистанционни обяви (на английски)",
+   "jobs": []
+  }
+ ]
+}
