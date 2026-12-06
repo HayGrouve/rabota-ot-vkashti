@@ -551,7 +551,7 @@
   "level": "По-трудна",
   "hours": "full",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-05"
+  "last_seen": "2026-12-06"
  },
  "zaplata.bg:705703": {
   "source": "zaplata.bg",
@@ -575,7 +575,7 @@
   "level": "Лесна",
   "hours": "part",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-05"
+  "last_seen": "2026-12-06"
  },
  "Himalayas:https://himalayas.app/companies/sme-careers/jobs/bulgarian-language-expert": {
   "source": "Himalayas",
@@ -655,6 +655,33 @@
   "level": "По-трудна",
   "hours": "full",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-05"
+  "last_seen": "2026-12-06"
+ },
+ "We Work Remotely:https://weworkremotely.com/remote-jobs/nogigiddy-remote-data-entry-clerk-7?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs": {
+  "source": "We Work Remotely",
+  "key": "We Work Remotely:https://weworkremotely.com/remote-jobs/nogigiddy-remote-data-entry-clerk-7?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+  "url": "https://weworkremotely.com/remote-jobs/nogigiddy-remote-data-entry-clerk-7?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+  "title": "Remote Data Entry Clerk",
+  "company": "NoGigiddy",
+  "city": "Anywhere in the World",
+  "salary": "",
+  "posted": "11 Nov 2025",
+  "until": "",
+  "remote": true,
+  "kind": "Contract",
+  "roles": [
+   "Данни / проверка / администрация"
+  ],
+  "flags": [
+   "изисква опит",
+   "обявата е на английски"
+  ],
+  "bulgarian": false,
+  "no_experience": false,
+  "effort": 2.4,
+  "level": "Средна",
+  "hours": "part",
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
  }
 }

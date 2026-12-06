@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-06",
+ "checked": "2026-12-06T16:04+02:00",
+ "sources": {
+  "zaplata.bg": 369,
+  "Jobicy": 100,
+  "Remote OK": 99,
+  "Working Nomads": 37,
+  "We Work Remotely": 100,
+  "Remotive": 14
+ },
+ "errors": [
+  "Himalayas: HTTPError: HTTP Error 429: Too Many Requests"
+ ],
+ "sections": [
+  {
+   "title": "На български или търсят български език",
+   "jobs": []
+  },
+  {
+   "title": "Други дистанционни обяви (на английски)",
+   "jobs": [
+    {
+     "source": "We Work Remotely",
+     "key": "We Work Remotely:https://weworkremotely.com/remote-jobs/nogigiddy-remote-data-entry-clerk-7?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+     "url": "https://weworkremotely.com/remote-jobs/nogigiddy-remote-data-entry-clerk-7?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+     "title": "Remote Data Entry Clerk",
+     "company": "NoGigiddy",
+     "city": "Anywhere in the World",
+     "salary": "",
+     "posted": "11 Nov 2025",
+     "until": "",
+     "remote": true,
+     "kind": "Contract",
+     "roles": [
+      "Данни / проверка / администрация"
+     ],
+     "flags": [
+      "изисква опит",
+      "обявата е на английски"
+     ],
+     "bulgarian": false,
+     "no_experience": false,
+     "effort": 2.4,
+     "level": "Средна",
+     "hours": "part",
+     "first_seen": "2026-12-06",
+     "last_seen": "2026-12-06"
+    }
+   ]
+  }
+ ]
+}
