@@ -1,0 +1,107 @@
+{
+ "date": "2026-12-07",
+ "checked": "2026-12-07T18:31+02:00",
+ "sources": {
+  "zaplata.bg": 372,
+  "Himalayas": 360,
+  "Jobicy": 100,
+  "Remote OK": 100,
+  "Working Nomads": 37,
+  "We Work Remotely": 100,
+  "Remotive": 14
+ },
+ "errors": [],
+ "sections": [
+  {
+   "title": "На български или търсят български език",
+   "jobs": [
+    {
+     "source": "Himalayas",
+     "key": "Himalayas:https://himalayas.app/companies/oliant-com/jobs/ai-assisted-data-entry-operator-europe",
+     "url": "https://himalayas.app/companies/oliant-com/jobs/ai-assisted-data-entry-operator-europe",
+     "title": "AI Assisted Data Entry Operator - Europe",
+     "company": "Oliant",
+     "city": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
+     "salary": "",
+     "posted": "2026-12-04",
+     "until": "2027-02-02",
+     "remote": true,
+     "kind": "Contractor",
+     "roles": [
+      "Данни / проверка / администрация"
+     ],
+     "flags": [
+      "обявата е на английски"
+     ],
+     "bulgarian": true,
+     "no_experience": false,
+     "effort": -0.2,
+     "level": "Лесна",
+     "hours": "freelance",
+     "first_seen": "2026-12-07",
+     "last_seen": "2026-12-07"
+    },
+    {
+     "source": "Himalayas",
+     "key": "Himalayas:https://himalayas.app/companies/aethercore/jobs/customer-support-anywhere-in-greece",
+     "url": "https://himalayas.app/companies/aethercore/jobs/customer-support-anywhere-in-greece",
+     "title": "Customer Support / Anywhere in Greece",
+     "company": "AetherCore",
+     "city": "Bulgaria, Greece, Portugal, Spain",
+     "salary": "",
+     "posted": "2026-12-05",
+     "until": "2027-02-03",
+     "remote": true,
+     "kind": "Full Time",
+     "roles": [
+      "Обслужване на клиенти"
+     ],
+     "flags": [
+      "обявата е на английски",
+      "изисква отличен английски",
+      "хибридна"
+     ],
+     "bulgarian": true,
+     "no_experience": false,
+     "effort": 4.0,
+     "level": "Средна",
+     "hours": "full",
+     "first_seen": "2026-12-07",
+     "last_seen": "2026-12-07"
+    },
+    {
+     "source": "Himalayas",
+     "key": "Himalayas:https://himalayas.app/companies/aethercore/jobs/customer-support-roles-remote-in-greece",
+     "url": "https://himalayas.app/companies/aethercore/jobs/customer-support-roles-remote-in-greece",
+     "title": "Customer Support Roles Remote in Greece",
+     "company": "AetherCore",
+     "city": "Bulgaria, Greece, Portugal, Spain",
+     "salary": "",
+     "posted": "2026-12-05",
+     "until": "2027-02-03",
+     "remote": true,
+     "kind": "Full Time",
+     "roles": [
+      "Обслужване на клиенти"
+     ],
+     "flags": [
+      "обявата е на английски",
+      "изисква отличен английски",
+      "хибридна"
+     ],
+     "bulgarian": true,
+     "no_experience": false,
+     "effort": 4.0,
+     "level": "Средна",
+     "hours": "full",
+     "first_seen": "2026-12-07",
+     "last_seen": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "title": "Други дистанционни обяви (на английски)",
+   "jobs": []
+  }
+ ]
+}
