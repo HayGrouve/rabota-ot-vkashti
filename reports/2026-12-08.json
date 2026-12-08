@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-08",
+ "checked": "2026-12-08T18:06+02:00",
+ "sources": {
+  "zaplata.bg": 375,
+  "Himalayas": 366,
+  "Jobicy": 100,
+  "Remote OK": 100,
+  "Working Nomads": 37,
+  "We Work Remotely": 100,
+  "Remotive": 15
+ },
+ "errors": [],
+ "sections": [
+  {
+   "title": "На български или търсят български език",
+   "jobs": []
+  },
+  {
+   "title": "Други дистанционни обяви (на английски)",
+   "jobs": [
+    {
+     "source": "Himalayas",
+     "key": "Himalayas:https://himalayas.app/companies/micro1/jobs/data-annotator",
+     "url": "https://himalayas.app/companies/micro1/jobs/data-annotator",
+     "title": "Data Annotator",
+     "company": "micro1",
+     "city": "Worldwide",
+     "salary": "6–10 USD",
+     "posted": "2026-12-08",
+     "until": "2027-02-06",
+     "remote": true,
+     "kind": "Contractor",
+     "roles": [
+      "AI / транскрипция",
+      "Данни / проверка / администрация"
+     ],
+     "flags": [
+      "обявата е на английски"
+     ],
+     "bulgarian": false,
+     "no_experience": true,
+     "effort": -1.2,
+     "level": "Лесна",
+     "hours": "freelance",
+     "first_seen": "2026-12-08",
+     "last_seen": "2026-12-08"
+    },
+    {
+     "source": "Himalayas",
+     "key": "Himalayas:https://himalayas.app/companies/openproject-gmbh/jobs/customer-support-success-specialist",
+     "url": "https://himalayas.app/companies/openproject-gmbh/jobs/customer-support-success-specialist",
+     "title": "Customer Support & Success Specialist",
+     "company": "OpenProject GmbH",
+     "city": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
+     "salary": "",
+     "posted": "2026-12-08",
+     "until": "2027-02-06",
+     "remote": true,
+     "kind": "Full Time",
+     "roles": [
+      "Обслужване на клиенти"
+     ],
+     "flags": [
+      "изисква 2+ г. опит",
+      "обявата е на английски"
+     ],
+     "bulgarian": false,
+     "no_experience": false,
+     "effort": 6.2,
+     "level": "По-трудна",
+     "hours": "full",
+     "first_seen": "2026-12-08",
+     "last_seen": "2026-12-08"
+    },
+    {
+     "source": "Himalayas",
+     "key": "Himalayas:https://himalayas.app/companies/spotter-labs/jobs/freight-dispatcher-remote-us-logistics-immediate-start-7042742334",
+     "url": "https://himalayas.app/companies/spotter-labs/jobs/freight-dispatcher-remote-us-logistics-immediate-start-7042742334",
+     "title": "Freight Dispatcher | Remote | US Logistics | Immediate Start",
+     "company": "Spotter Labs",
+     "city": "Worldwide",
+     "salary": "",
+     "posted": "2026-12-08",
+     "until": "2027-01-07",
+     "remote": true,
+     "kind": "Full Time",
+     "roles": [
+      "Диспечер / логистика"
+     ],
+     "flags": [
+      "изисква 3+ г. опит",
+      "обявата е на английски"
+     ],
+     "bulgarian": false,
+     "no_experience": false,
+     "effort": 7.0,
+     "level": "По-трудна",
+     "hours": "full",
+     "first_seen": "2026-12-08",
+     "last_seen": "2026-12-08"
+    }
+   ]
+  }
+ ]
+}
