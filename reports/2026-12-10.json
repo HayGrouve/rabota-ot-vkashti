@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-10",
+ "checked": "2026-12-10T22:27+02:00",
+ "sources": {
+  "zaplata.bg": 366,
+  "Himalayas": 359,
+  "Jobicy": 100,
+  "Remote OK": 100,
+  "Working Nomads": 41,
+  "We Work Remotely": 100,
+  "Remotive": 14
+ },
+ "errors": [],
+ "sections": [
+  {
+   "title": "На български или търсят български език",
+   "jobs": []
+  },
+  {
+   "title": "Други дистанционни обяви (на английски)",
+   "jobs": [
+    {
+     "source": "zaplata.bg",
+     "key": "zaplata.bg:705982",
+     "url": "https://www.zaplata.bg/erp-crm-developer/varna/705982/microsoft-dynamics-365-crm-integrationsingenieur-m-w-d-100-homeoffice/",
+     "title": "Microsoft Dynamics 365 CRM Integrationsingenieur (m/w/d) – 100% Homeoffice",
+     "company": "Bulwork  First IT/ ITES Recruitment Agency",
+     "city": "Варна",
+     "salary": "4200–4700 BGN/мес.",
+     "posted": "2026-12-10",
+     "until": "2027-01-07",
+     "remote": true,
+     "kind": "FULL_TIME TEMPORARY",
+     "roles": [
+      "Обслужване на клиенти"
+     ],
+     "flags": [
+      "обявата е на английски"
+     ],
+     "bulgarian": false,
+     "no_experience": false,
+     "effort": 2.5,
+     "level": "Средна",
+     "hours": "full",
+     "first_seen": "2026-12-10",
+     "last_seen": "2026-12-10"
+    }
+   ]
+  }
+ ]
+}
