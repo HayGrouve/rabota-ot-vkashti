@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-13",
+ "checked": "2026-12-13T21:38+02:00",
+ "sources": {
+  "zaplata.bg": 360,
+  "Himalayas": 362,
+  "Jobicy": 100,
+  "Remote OK": 100,
+  "Working Nomads": 37,
+  "We Work Remotely": 100,
+  "Remotive": 12
+ },
+ "errors": [],
+ "sections": [
+  {
+   "title": "На български или търсят български език",
+   "jobs": []
+  },
+  {
+   "title": "Други дистанционни обяви (на английски)",
+   "jobs": [
+    {
+     "source": "Himalayas",
+     "key": "Himalayas:https://himalayas.app/companies/stereoking/jobs/remote-customer-service",
+     "url": "https://himalayas.app/companies/stereoking/jobs/remote-customer-service",
+     "title": "Remote Customer Service",
+     "company": "Stereoking",
+     "city": "Worldwide",
+     "salary": "44500–72800 USD/год.",
+     "posted": "2026-12-13",
+     "until": "2027-02-11",
+     "remote": true,
+     "kind": "Full Time",
+     "roles": [
+      "Обслужване на клиенти"
+     ],
+     "flags": [
+      "обявата е на английски"
+     ],
+     "bulgarian": false,
+     "no_experience": false,
+     "effort": 3.0,
+     "level": "Средна",
+     "hours": "full",
+     "first_seen": "2026-12-13",
+     "last_seen": "2026-12-13"
+    }
+   ]
+  }
+ ]
+}
