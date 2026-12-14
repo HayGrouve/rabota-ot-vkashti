@@ -185,32 +185,6 @@
   "first_seen": "2026-11-18",
   "last_seen": "2026-12-14"
  },
- "Himalayas:https://himalayas.app/companies/micro1/jobs/retail-customer-support-specialist": {
-  "source": "Himalayas",
-  "key": "Himalayas:https://himalayas.app/companies/micro1/jobs/retail-customer-support-specialist",
-  "url": "https://himalayas.app/companies/micro1/jobs/retail-customer-support-specialist",
-  "title": "Retail Customer Support Specialist",
-  "company": "micro1",
-  "city": "Worldwide",
-  "salary": "18–28 USD",
-  "posted": "2026-11-20",
-  "until": "2027-01-19",
-  "remote": true,
-  "kind": "Contractor",
-  "roles": [
-   "Обслужване на клиенти"
-  ],
-  "flags": [
-   "обявата е на английски"
-  ],
-  "bulgarian": false,
-  "no_experience": true,
-  "effort": -2.3,
-  "level": "Лесна",
-  "hours": "part",
-  "first_seen": "2026-11-20",
-  "last_seen": "2026-12-14"
- },
  "Himalayas:https://himalayas.app/companies/rws-group/jobs/ai-data-specialist-bulgarian": {
   "source": "Himalayas",
   "key": "Himalayas:https://himalayas.app/companies/rws-group/jobs/ai-data-specialist-bulgarian",
@@ -893,6 +867,55 @@
   "level": "Средна",
   "hours": "full",
   "first_seen": "2026-12-13",
+  "last_seen": "2026-12-14"
+ },
+ "Himalayas:https://himalayas.app/companies/productive-playhouse/jobs/bulgarian-language-project-contributor": {
+  "source": "Himalayas",
+  "key": "Himalayas:https://himalayas.app/companies/productive-playhouse/jobs/bulgarian-language-project-contributor",
+  "url": "https://himalayas.app/companies/productive-playhouse/jobs/bulgarian-language-project-contributor",
+  "title": "Bulgarian Language Project Contributor",
+  "company": "Productive Playhouse",
+  "city": "Bulgaria",
+  "salary": "",
+  "posted": "2026-12-14",
+  "until": "2027-02-12",
+  "remote": true,
+  "kind": "Contractor",
+  "roles": [],
+  "flags": [
+   "изисква опит",
+   "обявата е на английски"
+  ],
+  "bulgarian": true,
+  "no_experience": false,
+  "effort": 2.4,
+  "level": "Средна",
+  "hours": "part",
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
+ "Himalayas:https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-bulgarian-english": {
+  "source": "Himalayas",
+  "key": "Himalayas:https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-bulgarian-english",
+  "url": "https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-bulgarian-english",
+  "title": "Bilingual Project Contributor (Bulgarian / English)",
+  "company": "Productive Playhouse",
+  "city": "Bulgaria",
+  "salary": "",
+  "posted": "2026-12-14",
+  "until": "2027-02-12",
+  "remote": true,
+  "kind": "Contractor",
+  "roles": [],
+  "flags": [
+   "обявата е на английски"
+  ],
+  "bulgarian": true,
+  "no_experience": false,
+  "effort": 0.5,
+  "level": "Лесна",
+  "hours": "part",
+  "first_seen": "2026-12-14",
   "last_seen": "2026-12-14"
  }
 }

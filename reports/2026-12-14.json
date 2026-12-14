@@ -1,12 +1,12 @@
 {
  "date": "2026-12-14",
- "checked": "2026-12-14T08:31+02:00",
+ "checked": "2026-12-14T23:51+02:00",
  "sources": {
-  "zaplata.bg": 360,
-  "Himalayas": 362,
+  "zaplata.bg": 353,
+  "Himalayas": 365,
   "Jobicy": 100,
   "Remote OK": 100,
-  "Working Nomads": 37,
+  "Working Nomads": 38,
   "We Work Remotely": 100,
   "Remotive": 12
  },
@@ -14,7 +14,57 @@
  "sections": [
   {
    "title": "На български или търсят български език",
-   "jobs": []
+   "jobs": [
+    {
+     "source": "Himalayas",
+     "key": "Himalayas:https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-bulgarian-english",
+     "url": "https://himalayas.app/companies/productive-playhouse/jobs/bilingual-project-contributor-bulgarian-english",
+     "title": "Bilingual Project Contributor (Bulgarian / English)",
+     "company": "Productive Playhouse",
+     "city": "Bulgaria",
+     "salary": "",
+     "posted": "2026-12-14",
+     "until": "2027-02-12",
+     "remote": true,
+     "kind": "Contractor",
+     "roles": [],
+     "flags": [
+      "обявата е на английски"
+     ],
+     "bulgarian": true,
+     "no_experience": false,
+     "effort": 0.5,
+     "level": "Лесна",
+     "hours": "part",
+     "first_seen": "2026-12-14",
+     "last_seen": "2026-12-14"
+    },
+    {
+     "source": "Himalayas",
+     "key": "Himalayas:https://himalayas.app/companies/productive-playhouse/jobs/bulgarian-language-project-contributor",
+     "url": "https://himalayas.app/companies/productive-playhouse/jobs/bulgarian-language-project-contributor",
+     "title": "Bulgarian Language Project Contributor",
+     "company": "Productive Playhouse",
+     "city": "Bulgaria",
+     "salary": "",
+     "posted": "2026-12-14",
+     "until": "2027-02-12",
+     "remote": true,
+     "kind": "Contractor",
+     "roles": [],
+     "flags": [
+      "изисква опит",
+      "обявата е на английски"
+     ],
+     "bulgarian": true,
+     "no_experience": false,
+     "effort": 2.4,
+     "level": "Средна",
+     "hours": "part",
+     "first_seen": "2026-12-14",
+     "last_seen": "2026-12-14"
+    }
+   ]
   },
   {
    "title": "Други дистанционни обяви (на английски)",
