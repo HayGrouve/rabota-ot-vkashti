@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-16",
+ "checked": "2026-12-16T02:51+02:00",
+ "sources": {
+  "zaplata.bg": 350,
+  "Himalayas": 360,
+  "Jobicy": 100,
+  "Remote OK": 100,
+  "Working Nomads": 40,
+  "We Work Remotely": 100,
+  "Remotive": 11
+ },
+ "errors": [],
+ "sections": [
+  {
+   "title": "На български или търсят български език",
+   "jobs": []
+  },
+  {
+   "title": "Други дистанционни обяви (на английски)",
+   "jobs": [
+    {
+     "source": "Himalayas",
+     "key": "Himalayas:https://himalayas.app/companies/arkscale-ventures/jobs/your-own-truck-dispatch-desk-monthly-allowance-from-day-one-profit-share",
+     "url": "https://himalayas.app/companies/arkscale-ventures/jobs/your-own-truck-dispatch-desk-monthly-allowance-from-day-one-profit-share",
+     "title": "Your own truck dispatch desk: monthly allowance from day one + profit share",
+     "company": "Arkscale Ventures",
+     "city": "Worldwide",
+     "salary": "",
+     "posted": "2026-12-15",
+     "until": "2027-01-13",
+     "remote": true,
+     "kind": "Contractor",
+     "roles": [
+      "Диспечер / логистика"
+     ],
+     "flags": [
+      "обявата е на английски"
+     ],
+     "bulgarian": false,
+     "no_experience": false,
+     "effort": -1.0,
+     "level": "Лесна",
+     "hours": "freelance",
+     "first_seen": "2026-12-16",
+     "last_seen": "2026-12-16"
+    }
+   ]
+  }
+ ]
+}
