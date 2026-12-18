@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-18",
+ "checked": "2026-12-18T12:53+02:00",
+ "sources": {
+  "zaplata.bg": 345,
+  "Himalayas": 357,
+  "Jobicy": 100,
+  "Remote OK": 100,
+  "Working Nomads": 43,
+  "We Work Remotely": 100,
+  "Remotive": 13
+ },
+ "errors": [],
+ "sections": [
+  {
+   "title": "На български или търсят български език",
+   "jobs": []
+  },
+  {
+   "title": "Други дистанционни обяви (на английски)",
+   "jobs": []
+  }
+ ]
+}
