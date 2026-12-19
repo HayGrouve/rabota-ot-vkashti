@@ -1,0 +1,51 @@
+{
+ "date": "2026-12-19",
+ "checked": "2026-12-19T12:24+02:00",
+ "sources": {
+  "zaplata.bg": 321,
+  "Himalayas": 351,
+  "Jobicy": 100,
+  "Remote OK": 99,
+  "Working Nomads": 39,
+  "We Work Remotely": 100,
+  "Remotive": 13
+ },
+ "errors": [],
+ "sections": [
+  {
+   "title": "На български или търсят български език",
+   "jobs": []
+  },
+  {
+   "title": "Други дистанционни обяви (на английски)",
+   "jobs": [
+    {
+     "source": "Himalayas",
+     "key": "Himalayas:https://himalayas.app/companies/upway/jobs/customer-care-bike-expert-freelance",
+     "url": "https://himalayas.app/companies/upway/jobs/customer-care-bike-expert-freelance",
+     "title": "Customer Care - Bike Expert (Freelance)",
+     "company": "Upway",
+     "city": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
+     "salary": "13–15 EUR",
+     "posted": "2026-12-18",
+     "until": "2027-02-16",
+     "remote": true,
+     "kind": "Contractor",
+     "roles": [
+      "Обслужване на клиенти"
+     ],
+     "flags": [
+      "обявата е на английски"
+     ],
+     "bulgarian": false,
+     "no_experience": false,
+     "effort": -1.0,
+     "level": "Лесна",
+     "hours": "freelance",
+     "first_seen": "2026-12-19",
+     "last_seen": "2026-12-19"
+    }
+   ]
+  }
+ ]
+}
