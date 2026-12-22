@@ -1,0 +1,134 @@
+{
+ "date": "2026-12-22",
+ "checked": "2026-12-22T14:20+02:00",
+ "sources": {
+  "zaplata.bg": 301,
+  "Himalayas": 347,
+  "Jobicy": 100,
+  "Remote OK": 99,
+  "Working Nomads": 39,
+  "We Work Remotely": 100,
+  "Remotive": 13
+ },
+ "errors": [],
+ "sections": [
+  {
+   "title": "На български или търсят български език",
+   "jobs": []
+  },
+  {
+   "title": "Други дистанционни обяви (на английски)",
+   "jobs": [
+    {
+     "source": "Himalayas",
+     "key": "Himalayas:https://himalayas.app/companies/sutherland/jobs/associate-customer-service-consultant-chat",
+     "url": "https://himalayas.app/companies/sutherland/jobs/associate-customer-service-consultant-chat",
+     "title": "Associate - Customer Service Consultant - Chat",
+     "company": "Sutherland",
+     "city": "Bulgaria",
+     "salary": "",
+     "posted": "2026-12-22",
+     "until": "2027-02-20",
+     "remote": true,
+     "kind": "Full Time",
+     "roles": [
+      "Обслужване на клиенти"
+     ],
+     "flags": [
+      "обявата е на английски"
+     ],
+     "bulgarian": false,
+     "no_experience": false,
+     "effort": 2.9,
+     "level": "Средна",
+     "hours": "full",
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22"
+    },
+    {
+     "source": "Himalayas",
+     "key": "Himalayas:https://himalayas.app/companies/sutherland/jobs/customer-service-consultant",
+     "url": "https://himalayas.app/companies/sutherland/jobs/customer-service-consultant",
+     "title": "Customer Service Consultant",
+     "company": "Sutherland",
+     "city": "Bulgaria",
+     "salary": "",
+     "posted": "2026-12-22",
+     "until": "2027-02-20",
+     "remote": true,
+     "kind": "Full Time",
+     "roles": [
+      "Обслужване на клиенти"
+     ],
+     "flags": [
+      "обявата е на английски"
+     ],
+     "bulgarian": false,
+     "no_experience": false,
+     "effort": 2.9,
+     "level": "Средна",
+     "hours": "full",
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22"
+    },
+    {
+     "source": "Himalayas",
+     "key": "Himalayas:https://himalayas.app/companies/sutherland/jobs/associate-customer-service-work-at-home-5749709379",
+     "url": "https://himalayas.app/companies/sutherland/jobs/associate-customer-service-work-at-home-5749709379",
+     "title": "Associate - Customer Service - Work At Home",
+     "company": "Sutherland",
+     "city": "Bulgaria",
+     "salary": "",
+     "posted": "2026-12-22",
+     "until": "2027-02-20",
+     "remote": true,
+     "kind": "Full Time",
+     "roles": [
+      "Обслужване на клиенти"
+     ],
+     "flags": [
+      "обявата е на английски"
+     ],
+     "bulgarian": false,
+     "no_experience": false,
+     "effort": 3.7,
+     "level": "Средна",
+     "hours": "full",
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22"
+    },
+    {
+     "source": "zaplata.bg",
+     "key": "zaplata.bg:706398",
+     "url": "https://www.zaplata.bg/kontakt-tsentrove-call-centers/sofia/706398/wfm-platform-automation-specialist-remote-or-hybrid/",
+     "title": "WFM Platform & Automation Specialist - Remote or Hybrid",
+     "company": "Elevate/ Изи Консулт ООД",
+     "city": "София",
+     "salary": "2800–3000 BGN/мес.",
+     "posted": "2026-12-21",
+     "until": "2027-01-18",
+     "remote": true,
+     "kind": "FULL_TIME TEMPORARY",
+     "roles": [
+      "Диспечер / логистика",
+      "Обслужване на клиенти",
+      "Данни / проверка / администрация"
+     ],
+     "flags": [
+      "изисква 3+ г. опит",
+      "обявата е на английски",
+      "изисква отличен английски",
+      "хибридна"
+     ],
+     "bulgarian": false,
+     "no_experience": false,
+     "effort": 9.8,
+     "level": "По-трудна",
+     "hours": "full",
+     "first_seen": "2026-12-22",
+     "last_seen": "2026-12-22"
+    }
+   ]
+  }
+ ]
+}
