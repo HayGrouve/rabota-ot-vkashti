@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-23",
+ "checked": "2026-12-23T13:56+02:00",
+ "sources": {
+  "zaplata.bg": 297,
+  "Himalayas": 346,
+  "Jobicy": 98,
+  "Remote OK": 100,
+  "Working Nomads": 37,
+  "We Work Remotely": 100,
+  "Remotive": 12
+ },
+ "errors": [],
+ "sections": [
+  {
+   "title": "На български или търсят български език",
+   "jobs": [
+    {
+     "source": "zaplata.bg",
+     "key": "zaplata.bg:706423",
+     "url": "https://www.zaplata.bg/kontakt-tsentrove-call-centers/sofia/706423/operator-tsentar-za-obazhdaniia-s-albanski-ezik/",
+     "title": "Оператор, център за обаждания с албански език",
+     "company": "TELUS Digital Bulgaria",
+     "city": "София",
+     "salary": "1227–1227 BGN/мес.",
+     "posted": "2026-12-22",
+     "until": "2027-01-19",
+     "remote": true,
+     "kind": "FULL_TIME TEMPORARY",
+     "roles": [
+      "Обслужване на клиенти"
+     ],
+     "flags": [],
+     "bulgarian": true,
+     "no_experience": false,
+     "effort": 2.2,
+     "level": "Средна",
+     "hours": "full",
+     "first_seen": "2026-12-23",
+     "last_seen": "2026-12-23"
+    },
+    {
+     "source": "zaplata.bg",
+     "key": "zaplata.bg:706424",
+     "url": "https://www.zaplata.bg/kontakt-tsentrove-call-centers/sofia/706424/operator-tsentar-za-obazhdaniia-s-amharski-ezik/",
+     "title": "Оператор, център за обаждания с амхарски език",
+     "company": "TELUS Digital Bulgaria",
+     "city": "София",
+     "salary": "1435–1435 BGN/мес.",
+     "posted": "2026-12-22",
+     "until": "2027-01-19",
+     "remote": true,
+     "kind": "FULL_TIME TEMPORARY",
+     "roles": [
+      "Обслужване на клиенти"
+     ],
+     "flags": [],
+     "bulgarian": true,
+     "no_experience": false,
+     "effort": 2.2,
+     "level": "Средна",
+     "hours": "full",
+     "first_seen": "2026-12-23",
+     "last_seen": "2026-12-23"
+    },
+    {
+     "source": "zaplata.bg",
+     "key": "zaplata.bg:706425",
+     "url": "https://www.zaplata.bg/kontakt-tsentrove-call-centers/sofia/706425/operator-tsentar-za-obazhdaniia-s-armenski-ezik/",
+     "title": "Оператор, център за обаждания с арменски език",
+     "company": "TELUS Digital Bulgaria",
+     "city": "София",
+     "salary": "920–920 BGN/мес.",
+     "posted": "2026-12-22",
+     "until": "2027-01-19",
+     "remote": true,
+     "kind": "FULL_TIME TEMPORARY",
+     "roles": [
+      "Обслужване на клиенти"
+     ],
+     "flags": [],
+     "bulgarian": true,
+     "no_experience": false,
+     "effort": 2.2,
+     "level": "Средна",
+     "hours": "full",
+     "first_seen": "2026-12-23",
+     "last_seen": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "title": "Други дистанционни обяви (на английски)",
+   "jobs": [
+    {
+     "source": "Himalayas",
+     "key": "Himalayas:https://himalayas.app/companies/boosta/jobs/customer-support-part-time",
+     "url": "https://himalayas.app/companies/boosta/jobs/customer-support-part-time",
+     "title": "Customer Support (Part-time)",
+     "company": "Boosta",
+     "city": "Worldwide",
+     "salary": "",
+     "posted": "2026-12-23",
+     "until": "2027-02-21",
+     "remote": true,
+     "kind": "Part Time",
+     "roles": [
+      "Обслужване на клиенти"
+     ],
+     "flags": [
+      "обявата е на английски"
+     ],
+     "bulgarian": false,
+     "no_experience": false,
+     "effort": -0.5,
+     "level": "Лесна",
+     "hours": "part",
+     "first_seen": "2026-12-23",
+     "last_seen": "2026-12-23"
+    }
+   ]
+  }
+ ]
+}
