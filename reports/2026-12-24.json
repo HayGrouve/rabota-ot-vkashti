@@ -1,0 +1,121 @@
+{
+ "date": "2026-12-24",
+ "checked": "2026-12-24T14:01+02:00",
+ "sources": {
+  "zaplata.bg": 297,
+  "Himalayas": 343,
+  "Jobicy": 95,
+  "Remote OK": 100,
+  "Working Nomads": 37,
+  "We Work Remotely": 100,
+  "Remotive": 12
+ },
+ "errors": [],
+ "sections": [
+  {
+   "title": "На български или търсят български език",
+   "jobs": [
+    {
+     "source": "zaplata.bg",
+     "key": "zaplata.bg:706443",
+     "url": "https://www.zaplata.bg/kontakt-tsentrove-call-centers/sofia/706443/operator-tsentar-za-obazhdaniia-s-ivrit/",
+     "title": "Оператор, център за обаждания с иврит",
+     "company": "TELUS Digital Bulgaria",
+     "city": "София",
+     "salary": "1400–1900 BGN/мес.",
+     "posted": "2026-12-23",
+     "until": "2027-01-20",
+     "remote": true,
+     "kind": "FULL_TIME TEMPORARY",
+     "roles": [
+      "Обслужване на клиенти"
+     ],
+     "flags": [],
+     "bulgarian": true,
+     "no_experience": false,
+     "effort": 2.2,
+     "level": "Средна",
+     "hours": "full",
+     "first_seen": "2026-12-24",
+     "last_seen": "2026-12-24"
+    },
+    {
+     "source": "zaplata.bg",
+     "key": "zaplata.bg:706448",
+     "url": "https://www.zaplata.bg/kontakt-tsentrove-call-centers/sofia/706448/operator-tsentar-za-obazhdaniia-s-kazahski-ezik/",
+     "title": "Оператор, център за обаждания с казахски език",
+     "company": "TELUS Digital Bulgaria",
+     "city": "София",
+     "salary": "1535–1535 BGN/мес.",
+     "posted": "2026-12-24",
+     "until": "2027-01-21",
+     "remote": true,
+     "kind": "FULL_TIME TEMPORARY",
+     "roles": [
+      "Обслужване на клиенти"
+     ],
+     "flags": [],
+     "bulgarian": true,
+     "no_experience": false,
+     "effort": 2.2,
+     "level": "Средна",
+     "hours": "full",
+     "first_seen": "2026-12-24",
+     "last_seen": "2026-12-24"
+    },
+    {
+     "source": "zaplata.bg",
+     "key": "zaplata.bg:706445",
+     "url": "https://www.zaplata.bg/kontakt-tsentrove-call-centers/sofia/706445/operator-tsentar-za-obazhdaniia-s-kirgizki-ezik/",
+     "title": "Оператор, център за обаждания с киргизки език",
+     "company": "TELUS Digital Bulgaria",
+     "city": "София",
+     "salary": "1535–1535 BGN/мес.",
+     "posted": "2026-12-23",
+     "until": "2027-01-20",
+     "remote": true,
+     "kind": "FULL_TIME TEMPORARY",
+     "roles": [
+      "Обслужване на клиенти"
+     ],
+     "flags": [],
+     "bulgarian": true,
+     "no_experience": false,
+     "effort": 2.2,
+     "level": "Средна",
+     "hours": "full",
+     "first_seen": "2026-12-24",
+     "last_seen": "2026-12-24"
+    },
+    {
+     "source": "zaplata.bg",
+     "key": "zaplata.bg:706461",
+     "url": "https://www.zaplata.bg/kontakt-tsentrove-call-centers/sofia/706461/operator-tsentar-za-obazhdaniia-s-uzbekski-ezik/",
+     "title": "Оператор, център за обаждания с узбекски език",
+     "company": "TELUS Digital Bulgaria",
+     "city": "София",
+     "salary": "1535–1535 BGN/мес.",
+     "posted": "2026-12-24",
+     "until": "2027-01-21",
+     "remote": true,
+     "kind": "FULL_TIME TEMPORARY",
+     "roles": [
+      "Обслужване на клиенти"
+     ],
+     "flags": [],
+     "bulgarian": true,
+     "no_experience": false,
+     "effort": 2.2,
+     "level": "Средна",
+     "hours": "full",
+     "first_seen": "2026-12-24",
+     "last_seen": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "title": "Други дистанционни обяви (на английски)",
+   "jobs": []
+  }
+ ]
+}
