@@ -25,7 +25,7 @@
   "level": "По-трудна",
   "hours": "full",
   "first_seen": "2026-11-07",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "Himalayas:https://himalayas.app/companies/operationsarmy/jobs/customer-service-representative-bulgaria-remote": {
   "source": "Himalayas",
@@ -52,7 +52,7 @@
   "level": "По-трудна",
   "hours": "full",
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "Himalayas:https://himalayas.app/companies/tsmg/jobs/audio-transcription-specialist-bulgarian-language": {
   "source": "Himalayas",
@@ -79,7 +79,7 @@
   "level": "Средна",
   "hours": "freelance",
   "first_seen": "2026-11-16",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "Himalayas:https://himalayas.app/companies/tsmg/jobs/quality-control-specialist-for-ai-ml-with-bulgarian-language": {
   "source": "Himalayas",
@@ -104,7 +104,7 @@
   "level": "Средна",
   "hours": "part",
   "first_seen": "2026-11-16",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "Himalayas:https://himalayas.app/companies/micro1/jobs/video-data-entry-specialist-latam-1384375471": {
   "source": "Himalayas",
@@ -130,34 +130,7 @@
   "level": "Лесна",
   "hours": "freelance",
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-30"
- },
- "Himalayas:https://himalayas.app/companies/rws-group/jobs/ai-data-specialist-bulgarian": {
-  "source": "Himalayas",
-  "key": "Himalayas:https://himalayas.app/companies/rws-group/jobs/ai-data-specialist-bulgarian",
-  "url": "https://himalayas.app/companies/rws-group/jobs/ai-data-specialist-bulgarian",
-  "title": "AI Data Specialist - Bulgarian",
-  "company": "RWS Group",
-  "city": "Bulgaria",
-  "salary": "7–7 USD",
-  "posted": "2026-11-21",
-  "until": "2027-01-20",
-  "remote": true,
-  "kind": "Contractor",
-  "roles": [
-   "Данни / проверка / администрация"
-  ],
-  "flags": [
-   "обявата е на английски",
-   "изисква отличен английски"
-  ],
-  "bulgarian": true,
-  "no_experience": false,
-  "effort": 1.3,
-  "level": "Лесна",
-  "hours": "part",
-  "first_seen": "2026-11-21",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "Himalayas:https://himalayas.app/companies/inv/jobs/bulgarian-language-specialist-freelance-ai-trainer-project": {
   "source": "Himalayas",
@@ -183,7 +156,7 @@
   "level": "Лесна",
   "hours": "freelance",
   "first_seen": "2026-11-29",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "Himalayas:https://himalayas.app/companies/welo-global/jobs/ads-quality-rater-bulgarian-bulgaria": {
   "source": "Himalayas",
@@ -209,7 +182,7 @@
   "level": "Лесна",
   "hours": "part",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "Himalayas:https://himalayas.app/companies/rise-data-labs/jobs/remote-image-annotation-specialist-flexible-hours": {
   "source": "Himalayas",
@@ -235,7 +208,7 @@
   "level": "Лесна",
   "hours": "part",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "Himalayas:https://himalayas.app/companies/mercor/jobs/ai-annotation-specialist-fully-remote-upto-30-hr-3730536384": {
   "source": "Himalayas",
@@ -262,7 +235,7 @@
   "level": "Средна",
   "hours": "freelance",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "Himalayas:https://himalayas.app/companies/mercor/jobs/ai-workflow-evaluator-ai-trainer": {
   "source": "Himalayas",
@@ -288,59 +261,7 @@
   "level": "Лесна",
   "hours": "freelance",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-30"
- },
- "zaplata.bg:705668": {
-  "source": "zaplata.bg",
-  "key": "zaplata.bg:705668",
-  "url": "https://www.zaplata.bg/kontakt-tsentrove-call-centers/varna/705668/customer-service-representative-with-english/",
-  "title": "Customer Service Representative with English",
-  "company": "РизълтсСиЕкс България ЕАД",
-  "city": "Варна",
-  "salary": "818–1943 BGN/мес.",
-  "posted": "2026-12-03",
-  "until": "2026-12-31",
-  "remote": true,
-  "kind": "FULL_TIME TEMPORARY",
-  "roles": [
-   "Обслужване на клиенти"
-  ],
-  "flags": [
-   "изисква опит",
-   "обявата е на английски",
-   "има нощни смени"
-  ],
-  "bulgarian": false,
-  "no_experience": false,
-  "effort": 5.1,
-  "level": "По-трудна",
-  "hours": "full",
-  "first_seen": "2026-12-04",
-  "last_seen": "2026-12-30"
- },
- "zaplata.bg:705703": {
-  "source": "zaplata.bg",
-  "key": "zaplata.bg:705703",
-  "url": "https://www.zaplata.bg/kontakt-tsentrove-call-centers/sofia/705703/satrudnik-prodazhbi/",
-  "title": "Сътрудник продажби",
-  "company": "Нова 7М ЕООД",
-  "city": "София",
-  "salary": "600–1500 BGN/мес.",
-  "posted": "2026-12-03",
-  "until": "2026-12-31",
-  "remote": true,
-  "kind": "FULL_TIME PART_TIME TEMPORARY",
-  "roles": [
-   "Обслужване на клиенти"
-  ],
-  "flags": [],
-  "bulgarian": true,
-  "no_experience": false,
-  "effort": -1.3,
-  "level": "Лесна",
-  "hours": "part",
-  "first_seen": "2026-12-04",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "Himalayas:https://himalayas.app/companies/sme-careers/jobs/bulgarian-language-expert": {
   "source": "Himalayas",
@@ -366,7 +287,7 @@
   "level": "По-трудна",
   "hours": "freelance",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "zaplata.bg:698245": {
   "source": "zaplata.bg",
@@ -393,7 +314,7 @@
   "level": "По-трудна",
   "hours": "full",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "Himalayas:https://himalayas.app/companies/aethercore/jobs/customer-support-anywhere-in-greece": {
   "source": "Himalayas",
@@ -421,7 +342,7 @@
   "level": "Средна",
   "hours": "full",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "Himalayas:https://himalayas.app/companies/aethercore/jobs/customer-support-roles-remote-in-greece": {
   "source": "Himalayas",
@@ -449,7 +370,7 @@
   "level": "Средна",
   "hours": "full",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "Himalayas:https://himalayas.app/companies/oliant-com/jobs/ai-assisted-data-entry-operator-europe": {
   "source": "Himalayas",
@@ -475,7 +396,7 @@
   "level": "Лесна",
   "hours": "freelance",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "zaplata.bg:705982": {
   "source": "zaplata.bg",
@@ -501,7 +422,7 @@
   "level": "Средна",
   "hours": "full",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "Himalayas:https://himalayas.app/companies/lifted-an-upwork-company/jobs/bulgarian-speakers-needed-to-help-train-ai-agents-on-tasks": {
   "source": "Himalayas",
@@ -525,7 +446,7 @@
   "level": "Лесна",
   "hours": "freelance",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "Himalayas:https://himalayas.app/companies/volga-partners/jobs/ai-language-specialist-bulgarian-l2-expertise": {
   "source": "Himalayas",
@@ -550,7 +471,7 @@
   "level": "По-трудна",
   "hours": "full",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "Himalayas:https://himalayas.app/companies/productive-playhouse/jobs/bulgarian-language-project-contributor": {
   "source": "Himalayas",
@@ -575,7 +496,7 @@
   "level": "Средна",
   "hours": "part",
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "Himalayas:https://himalayas.app/companies/arkscale-ventures/jobs/your-own-truck-dispatch-desk-monthly-allowance-from-day-one-profit-share": {
   "source": "Himalayas",
@@ -601,7 +522,7 @@
   "level": "Лесна",
   "hours": "freelance",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "Himalayas:https://himalayas.app/companies/veta-virtual/jobs/customer-support-specialist": {
   "source": "Himalayas",
@@ -631,7 +552,7 @@
   "level": "По-трудна",
   "hours": "full",
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "Himalayas:https://himalayas.app/companies/upway/jobs/customer-care-bike-expert-freelance": {
   "source": "Himalayas",
@@ -657,7 +578,7 @@
   "level": "Лесна",
   "hours": "freelance",
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "zaplata.bg:706398": {
   "source": "zaplata.bg",
@@ -688,7 +609,7 @@
   "level": "По-трудна",
   "hours": "full",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "Himalayas:https://himalayas.app/companies/sutherland/jobs/customer-service-consultant": {
   "source": "Himalayas",
@@ -714,7 +635,7 @@
   "level": "Средна",
   "hours": "full",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "Himalayas:https://himalayas.app/companies/sutherland/jobs/associate-customer-service-consultant-chat": {
   "source": "Himalayas",
@@ -740,7 +661,7 @@
   "level": "Средна",
   "hours": "full",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "Himalayas:https://himalayas.app/companies/sutherland/jobs/associate-customer-service-work-at-home-5749709379": {
   "source": "Himalayas",
@@ -766,7 +687,7 @@
   "level": "Средна",
   "hours": "full",
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "zaplata.bg:706424": {
   "source": "zaplata.bg",
@@ -790,7 +711,7 @@
   "level": "Средна",
   "hours": "full",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "zaplata.bg:706423": {
   "source": "zaplata.bg",
@@ -814,7 +735,7 @@
   "level": "Средна",
   "hours": "full",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "zaplata.bg:706425": {
   "source": "zaplata.bg",
@@ -838,7 +759,7 @@
   "level": "Средна",
   "hours": "full",
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "zaplata.bg:706443": {
   "source": "zaplata.bg",
@@ -862,7 +783,7 @@
   "level": "Средна",
   "hours": "full",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "zaplata.bg:706445": {
   "source": "zaplata.bg",
@@ -886,7 +807,7 @@
   "level": "Средна",
   "hours": "full",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "zaplata.bg:706448": {
   "source": "zaplata.bg",
@@ -910,7 +831,7 @@
   "level": "Средна",
   "hours": "full",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "zaplata.bg:706461": {
   "source": "zaplata.bg",
@@ -934,7 +855,7 @@
   "level": "Средна",
   "hours": "full",
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "Himalayas:https://himalayas.app/companies/recruit4work/jobs/nederlands-customer-service-agent-in-bulgarije": {
   "source": "Himalayas",
@@ -960,7 +881,7 @@
   "level": "Средна",
   "hours": "full",
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "Himalayas:https://himalayas.app/companies/lightly-ag/jobs/data-annotation-contributor-eea-based": {
   "source": "Himalayas",
@@ -988,7 +909,7 @@
   "level": "Средна",
   "hours": "part",
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  "Jobicy:173407": {
   "source": "Jobicy",
@@ -1014,6 +935,6 @@
   "level": "Лесна",
   "hours": "part",
   "first_seen": "2026-12-30",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  }
 }
